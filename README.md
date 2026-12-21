@@ -6,13 +6,11 @@ Build a text-to-video or image-to-video workflow with the [SeeGen AI API](https:
 
 ## One station, two styles
 
-| 01 · Platform Ambush | 02 · Midnight Duel |
-|:---:|:---:|
-| [![Agent evading an attack beside a passing train](media/agent.gif)](media/agent.mp4) | [![Two swords clash in the rain](media/duel.gif)](media/duel.mp4) |
-| Text to video · 6 s · 720p | Image to video · 10 s · 720p |
-| [Full video with sound](media/agent.mp4) · [Request JSON](examples/agent.json) | [Full video with sound](media/duel.mp4) · [Input image](media/duel-input.jpg) · [Request JSON](examples/duel.json) |
-
 ### 01 · Platform Ambush — text to video
+
+https://github.com/user-attachments/assets/b79504d9-701b-4810-bdb9-89fd23d9adfc
+
+**Seedance 2.6 · 6s · 720p** · [Request JSON](examples/agent.json) · [Original MP4](media/agent.mp4)
 
 The camera starts behind the agent and swings to the side as she dodges a punch. Watch how the passing train fills the background as the camera settles on her face. The prompt describes the camera’s path in relation to the action, without timestamps.
 
@@ -32,6 +30,10 @@ Grounded physical choreography, realistic body weight and momentum, authentic ha
 </details>
 
 ### 02 · Midnight Duel — image to video
+
+https://github.com/user-attachments/assets/53a1208b-d6ba-4a4d-a079-f03a1980bd3c
+
+**Seedance 2.6 · 10s · 720p** · [Request JSON](examples/duel.json) · [Original MP4](media/duel.mp4)
 
 The opening image establishes the silver hair, red scarf and station lighting. The prompt divides the action into four beats, from the close-up to the final exchange.
 
