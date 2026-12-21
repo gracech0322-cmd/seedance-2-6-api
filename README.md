@@ -1,8 +1,8 @@
 # Seedance 2.6 API Guide & Examples for SeeGen AI
 
-Build a text-to-video or image-to-video workflow with the [SeeGen AI API](https://seegen.ai/api-docs). Both clips below were generated with **Seedance 2.6** (`sd2.6`). The Python, Node.js and cURL quickstart also supports Flash.
+Build a text-to-video or image-to-video workflow with the [SeeGen AI API](https://seegen.ai/api-docs/?utm_source=git&utm_campaign=sd26). Both clips below were generated with **Seedance 2.6** (`sd2.6`). The Python, Node.js and cURL quickstart also supports Flash.
 
-[Try the generator](https://seegen.ai/seedance-2-6) · [Get an API key](https://seegen.ai/account) · [API reference & pricing](https://seegen.ai/api-docs)
+[Try the generator](https://seegen.ai/seedance-2-6/?utm_source=git&utm_campaign=sd26) · [Get an API key](https://seegen.ai/account/?utm_source=git&utm_campaign=sd26) · [API reference & pricing](https://seegen.ai/api-docs/?utm_source=git&utm_campaign=sd26)
 
 ## One station, two styles
 
@@ -69,7 +69,7 @@ After [setting your API key](#quickstart), choose a command below. The request t
 
 ## Try the API with 200 credits
 
-New users can register on [SeeGen AI](https://seegen.ai/) and join its official Discord community to receive **200 trial credits**. Check your balance before submitting a job.
+New users can register on [SeeGen AI](https://seegen.ai/?utm_source=git&utm_campaign=sd26) and join its official Discord community to receive **200 trial credits**. Check your balance before submitting a job.
 
 The [Flash quickstart](examples/flash.json) runs the same six-second agent prompt on `sd2.6-flash` for **156 credits** at the rates below. The shortest standard Seedance 2.6 text-to-video job costs **256 credits** (4 seconds at 720p). Choose Flash to stay within the trial balance.
 
@@ -129,7 +129,7 @@ On success, open `output[0].url`. On failure, inspect `error`. If polling stops,
 
 ### API pricing in credits
 
-Rates below apply to requests without video input. Check [live SeeGen pricing](https://seegen.ai/api-docs) before running a batch.
+Rates below apply to requests without video input. Check [live SeeGen pricing](https://seegen.ai/api-docs/?utm_source=git&utm_campaign=sd26) before running a batch.
 
 | Model | 720p / second | 1080p / second | 4K / second | 5 s at 720p |
 |---|---:|---:|---:|---:|
@@ -155,7 +155,7 @@ Copy a template, replace every `REPLACE_` value, then pass the file to either sc
 
 Use media you have permission to process. Images and videos of real people require review before use.
 
-1. Follow the [SeeGen Assets instructions](https://seegen.ai/api-docs) to upload through `POST /api/v1/assets/upload`.
+1. Follow the [SeeGen Assets instructions](https://seegen.ai/api-docs/?utm_source=git&utm_campaign=sd26) to upload through `POST /api/v1/assets/upload`.
 2. Check `GET /api/v1/assets/status` until the supplier status is `ACTIVE`. If a separate content review applies, proceed only when it permits use (`ALLOW` or `DISABLED`).
 3. Copy the entire returned `asset://` URI into the template. Video inputs require uploaded assets. A public MP4 link, including the previous job’s output URL, cannot go directly into `videoUrls`.
 
@@ -176,4 +176,4 @@ Use media you have permission to process. Images and videos of real people requi
 | Connection drops during submission | Check your SeeGen job history before retrying to avoid duplicate charges. |
 | The video looks cropped | Check the opening frame’s aspect ratio in image mode or the explicit ratio in reference mode. |
 
-For account-specific limits, current rates and full request schemas, see the [SeeGen API documentation](https://seegen.ai/api-docs).
+For account-specific limits, current rates and full request schemas, see the [SeeGen API documentation](https://seegen.ai/api-docs/?utm_source=git&utm_campaign=sd26).
