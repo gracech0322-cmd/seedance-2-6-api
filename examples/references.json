@@ -1,0 +1,15 @@
+{
+  "model": "sd2.6",
+  "inputs": {
+    "prompt": "Use the swordswoman from Image 1 and the platform from Image 2. Follow her as she draws her sword in the rain.",
+    "duration": "5s",
+    "resolution": "1280x720",
+    "outputResolution": "720p",
+    "generateAudio": true,
+    "urls": [
+      "REPLACE_CHARACTER_URL",
+      "REPLACE_PLATFORM_URL"
+    ],
+    "videoInputMode": "reference"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "model": "sd2.6",
+  "inputs": {
+    "prompt": "A spectacular Japanese anime action sequence set on an abandoned railway platform at midnight, under heavy rain. A high-speed train races past in the background, its illuminated windows creating streaks of light across the scene.\nA beautiful young female swordswoman with long flowing silver-white hair, wearing a fitted black combat uniform and a crimson scarf, faces a mysterious black-haired male swordsman wearing a dark navy cloak. Both wield Japanese katanas.\n0–2s: Extreme close-up of the female swordswoman's intense blue eyes. Raindrops slide down her face. Her hand tightens around the sword handle. Suddenly, she launches forward at explosive speed, sending water bursting beneath her feet.\n2–5s: The camera tracks alongside her at ground level. The two swordsmen collide in the middle of the platform, exchanging a rapid series of powerful sword strikes and precise parries. Bright orange sparks explode with every blade collision. Their hair and clothing react violently to the movement.\n5–8s: The camera rotates 180 degrees around the fighters as the woman ducks beneath a horizontal slash, pivots gracefully and delivers a powerful counterattack. A brilliant crescent-shaped blue energy trail follows her blade, splitting the falling rain and sending a massive wave of water across the platform.\n8–10s: Both fighters dash past each other in a final lightning-fast exchange. A brief moment of complete silence. The woman slowly straightens her body, her crimson scarf flowing in the wind. Behind her, a metal pillar splits diagonally and collapses as the train disappears into the darkness.\nPremium hand-drawn 2D Japanese theatrical anime, sophisticated character design, sharp expressive linework, detailed cel shading, fluid sakuga animation, dynamic perspective distortion, dramatic foreshortening, carefully timed impact frames, cinematic speed ramps, hand-drawn motion smears, realistic weight and momentum, deep midnight blues contrasted with vivid crimson and electric blue.\nPowerful sword clashes, rushing wind, heavy rainfall, thunderous train sounds and an intense orchestral soundtrack. No dialogue, no subtitles, no watermark.",
+    "duration": "10s",
+    "resolution": "auto",
+    "outputResolution": "720p",
+    "generateAudio": true,
+    "urls": [
+      "REPLACE_IMAGE_URL"
+    ],
+    "videoInputMode": "keyframe"
+  }
+}

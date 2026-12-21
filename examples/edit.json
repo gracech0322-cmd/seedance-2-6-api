@@ -1,0 +1,14 @@
+{
+  "model": "sd2.6",
+  "inputs": {
+    "prompt": "In Video 1, change the agent’s charcoal trench coat to burgundy. Preserve her face, the fight choreography and the passing train.",
+    "resolution": "1280x720",
+    "outputResolution": "720p",
+    "generateAudio": true,
+    "videoInputMode": "reference",
+    "mode": "edit",
+    "videoUrls": [
+      "asset://REPLACE_VIDEO_ID"
+    ]
+  }
+}

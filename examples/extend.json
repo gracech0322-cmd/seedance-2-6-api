@@ -1,0 +1,15 @@
+{
+  "model": "sd2.6",
+  "inputs": {
+    "prompt": "Continue from the last frame of Video 1. The agent looks down the platform as the train clears the station. Follow her as she starts walking again.",
+    "duration": "5s",
+    "resolution": "1280x720",
+    "outputResolution": "720p",
+    "generateAudio": true,
+    "videoInputMode": "reference",
+    "mode": "extend",
+    "videoUrls": [
+      "asset://REPLACE_VIDEO_ID"
+    ]
+  }
+}

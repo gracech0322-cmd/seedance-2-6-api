@@ -1,0 +1,10 @@
+{
+  "model": "sd2.6",
+  "inputs": {
+    "prompt": "A continuous cinematic tracking shot on a nearly empty European railway platform at night. A female intelligence agent with short dark hair and a charcoal trench coat walks briskly forward. The camera follows closely behind her at shoulder height.\nA man in a black jacket approaches from the opposite direction and suddenly throws a punch. She instinctively slips sideways. The camera swings around them into a dynamic side view, maintaining clear spatial continuity.\nShe redirects his momentum and throws him onto the platform. The camera dips naturally with the movement, then rises into an intimate close-up of her face.\nA silver train rushes past behind her, sending her hair and coat fluttering violently. She turns her head slightly, breathing heavily but remaining composed.\nGrounded physical choreography, realistic body weight and momentum, authentic handheld cinematography, practical station lighting, muted colors, subtle 35mm film grain, natural skin texture, restrained cinematic contrast. Real-time action, one uninterrupted take, no slow motion, no exaggerated movements.",
+    "duration": "6s",
+    "resolution": "1280x720",
+    "outputResolution": "720p",
+    "generateAudio": true
+  }
+}
